@@ -1,7 +1,7 @@
 # WELD-BOT — RAG 기반 로봇 용접 AI 진단 서비스
 
 > SK Networks Family AI Camp 23기 팀 프로젝트 (2026.2.27 ~ 3.25, 5인) · PM / AI Agent / Backend · 기여도 80%
-> 코드: [3차 RAG 챗봇](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-3rd-2TEAM) · [4차 HMI 서비스](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-4th-2TEAM)
+> 코드: [3rd-rag-chatbot/](3rd-rag-chatbot) (원본 [SKN23-3rd-2TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-3rd-2TEAM)) · [4th-hmi-service/](4th-hmi-service) (원본 [SKN23-4th-2TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-4th-2TEAM)) — 팀 저장소를 커밋 기록째 옮겨 왔습니다
 
 ## 문제
 로봇 용접 에러가 나면 작업자가 방대한 매뉴얼을 직접 찾아야 해서 초기 대응이 늦어지고, 설비가 멈추는 시간이 길어진다. 로봇 용접·티칭을 2년 하면서 직접 겪은 문제다.
