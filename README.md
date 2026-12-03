@@ -1,6 +1,7 @@
 # WELD-BOT — RAG 기반 로봇 용접 AI 진단 서비스
 
-> SK Networks Family AI Camp 23기 팀 프로젝트 (2026.2.27 ~ 3.25, 5인) · PM / AI Agent / Backend · 기여도 80%
+> SK Networks Family AI Camp 23기 팀 프로젝트 (2026.2.27 ~ 3.25, 5인) · 기여도 80%
+> 역할: 3차 AI/RAG 설계·풀스택 통합 / 4차 PM·작업자 화면(FE)
 > 코드: [3rd-rag-chatbot/](3rd-rag-chatbot) (원본 [SKN23-3rd-2TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-3rd-2TEAM)) · [4th-hmi-service/](4th-hmi-service) (원본 [SKN23-4th-2TEAM](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN23-4th-2TEAM)) — 팀 저장소를 커밋 기록째 옮겨 왔습니다
 
 ## 문제
